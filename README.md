@@ -1,1 +1,0 @@
-# LoRa-IoT-AWS-Monitoring
